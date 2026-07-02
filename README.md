@@ -1,4 +1,4 @@
-#  Data Cleaning & Preparation — SkillCraft Technology Internship
+#  Data Cleaning & Preparation 
 
 ## Project Overview
 This project involves loading the Global Superstore 
